@@ -1,322 +1,25 @@
-<!DOCTYPE HTML>
-<html lang="en-US">
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-      <meta name="twitter:card"  content="summary_large_image" />
-      <meta  property="og:title" content="Ophir Zadicareo" />
-      <meta  property="og:image" content="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/b722ea21-52e0-4a52-9bc4-521bd0bca61e_rwc_430x0x581x773x581.png?h=0449d1839671ec4a96f1b803e3486d1a" />
-      <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQMAAAAlPW0iAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAADUExURUxpcU3H2DoAAAABdFJOUwBA5thmAAAADElEQVQI12NgIA0AAAAwAAHHqoWOAAAAAElFTkSuQmCC"  />
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,500;1,9..144,600&family=Montserrat:wght@400;500;600;700&display=swap" />
-      <link rel="stylesheet" href="dist/css/main.css" type="text/css" />
-      <link rel="stylesheet" href="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f42d1fd635532e1957c3a0c1a1b07a761771687749.css?h=798b5c36389302045c1fdea556e5300a" type="text/css" />
-    <link rel="canonical" href="https://ophirza.myportfolio.com/new-portfolio" />
-      <title>Ophir Zadicareo</title>
-    <style>
-      *, *::before, *::after { box-sizing: border-box; }
-      html { scroll-behavior: smooth; }
-      html, body { overflow-x: hidden; width: 100%; }
-
-      /* ── Hero ── */
-      .site-hero {
-        position: relative;
-        min-height: 100vh;
-        display: flex;
-        align-items: center;
-        padding: 48px 5% 80px;
-        background: #23074d;
-        overflow: hidden;
-      }
-      /* ── Mesh canvas ── */
-      .hero-canvas {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        z-index: 0;
-        pointer-events: none;
-        image-rendering: auto;
-      }
-      .hero-inner {
-        position: relative;
-        z-index: 1;
-        max-width: 700px;
-      }
-      .hero-eyebrow {
-        display: block;
-        font-family: 'Helvetica Neue', Arial, sans-serif;
-        font-size: 11px;
-        font-weight: 500;
-        letter-spacing: 2px;
-        text-transform: uppercase;
-        color: rgba(255,255,255,0.5);
-        margin-bottom: 24px;
-      }
-      .hero-title {
-        font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
-        font-size: clamp(52px, 8vw, 104px);
-        font-weight: 500;
-        font-style: italic;
-        font-optical-sizing: auto;
-        line-height: 1.0;
-        letter-spacing: -1px;
-        color: #fff;
-        margin: 0 0 32px;
-        white-space: nowrap;
-      }
-      @media (max-width: 600px) {
-        .hero-title { white-space: normal; }
-      }
-      .hero-sub {
-        font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
-        font-size: 18px;
-        line-height: 26.6px;
-        color: rgba(255,255,255,0.7);
-        margin: 0 0 48px;
-        max-width: 480px;
-      }
-      .hero-cta {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
-        font-size: 12px;
-        font-weight: 600;
-        letter-spacing: 1.5px;
-        text-transform: uppercase;
-        text-decoration: none;
-        color: #fff;
-        background: transparent;
-        border: 1.5px solid rgba(255,255,255,0.6);
-        padding: 15px 30px;
-        border-radius: 2px;
-        transition: background 0.2s, border-color 0.2s, transform 0.2s;
-      }
-      .hero-cta:hover {
-        background: rgba(255,255,255,0.12);
-        border-color: #fff;
-        transform: translateY(-1px);
-      }
-      .hero-arrow { display: inline-block; transition: transform 0.2s; }
-      .hero-cta:hover .hero-arrow { transform: translateY(3px); }
-      .hero-meta {
-        font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
-        font-size: 13px;
-        letter-spacing: 0.5px;
-        color: rgba(255,255,255,0.45);
-        margin: 40px 0 0;
-      }
-      .hero-deco {
-        position: absolute;
-        right: -1%;
-        bottom: -10%;
-        font-family: 'Helvetica Neue', Arial, sans-serif;
-        font-size: clamp(180px, 22vw, 340px);
-        font-weight: 900;
-        color: rgba(255,255,255,0.04);
-        letter-spacing: -10px;
-        line-height: 1;
-        user-select: none;
-        pointer-events: none;
-        z-index: 1;
-      }
-      @media (max-width: 768px) {
-        .site-hero { min-height: 72vh; padding: 80px 4% 60px; }
-        .hero-deco { display: none; }
-      }
-
-      .site-content { width: 100% !important; margin: 0 !important; }
-      .site-wrap, .site-container, main { max-width: none !important; width: 100% !important; padding: 0 !important; }
-      .site-header {
-        left: 0 !important; width: 100% !important;
-        padding-left: 5% !important; padding-right: 5% !important;
-        padding-top: 12px !important; padding-bottom: 12px !important;
-        height: 48px !important;
-        box-sizing: border-box !important;
-        background: transparent !important;
-        border-bottom: none !important;
-        position: fixed !important;
-        top: 0 !important;
-        z-index: 100 !important;
-      }
-      .site-header a,
-      .site-header .nav-container a {
-        color: rgba(255,255,255,0.75) !important;
-      }
-      .site-header a:hover,
-      .site-header a.active {
-        color: #fff !important;
-      }
-      .header-placeholder {
-        display: none !important;
-      }
-
-      .project-covers {
-        display: flex !important;
-        flex-direction: column !important;
-        gap: 24px !important;
-        padding: 40px 5% 60px !important;
-        margin: 0 !important;
-      }
-
-      .project-cover {
-        display: flex !important;
-        flex-direction: row !important;
-        width: 100% !important;
-        height: 340px !important;
-        text-decoration: none !important;
-        color: inherit !important;
-        border-bottom: 1px solid rgba(255,255,255,0.07);
-        overflow: hidden !important;
-        cursor: pointer;
-      }
-
-      .cover-content-container {
-        display: flex !important;
-        flex-direction: row !important;
-        width: 100% !important;
-        height: 100% !important;
-        gap: 24px !important;
-      }
-
-      /* Image — 1/3 */
-      .cover-image-wrap {
-        flex: 0 0 33.333% !important;
-        height: 100% !important;
-        overflow: hidden !important;
-      }
-
-      .cover-image,
-      .cover,
-      .cover-normal,
-      .cover-rollover {
-        width: 100% !important;
-        height: 100% !important;
-      }
-
-      .cover__img {
-        width: 100% !important;
-        height: 100% !important;
-        object-fit: cover !important;
-        display: block !important;
-      }
-
-      /* Text panel — 2/3 */
-      .project-cover .details-wrap {
-        position: static !important;
-        flex: 1 1 auto !important;
-        display: flex !important;
-        flex-direction: column !important;
-        justify-content: center !important;
-        align-items: flex-start !important;
-        text-align: left !important;
-        padding: 48px 72px !important;
-        background: #221f2e !important;
-        border: none !important;
-        box-sizing: border-box !important;
-        overflow: hidden !important;
-        opacity: 1 !important;
-        visibility: visible !important;
-        transform: none !important;
-        transition: none !important;
-        left: auto !important;
-        top: auto !important;
-        width: auto !important;
-        height: 100% !important;
-      }
-
-      .project-cover:hover .details-wrap,
-      .project-cover.touch-hover .details-wrap {
-        opacity: 1 !important;
-        transform: none !important;
-      }
-
-      .project-cover .details,
-      .project-cover .details-inner {
-        all: unset !important;
-        display: block !important;
-        width: 100% !important;
-        opacity: 1 !important;
-        visibility: visible !important;
-      }
-
-      .card-meta {
-        font-family: 'Helvetica Neue', Arial, sans-serif;
-        font-size: 11px;
-        font-weight: 500;
-        color: rgba(237,233,248,0.32);
-        letter-spacing: 1.5px;
-        text-transform: uppercase;
-        margin-bottom: 14px;
-        display: block;
-      }
-
-      .project-cover .title {
-        font-size: 40px !important;
-        font-weight: 700 !important;
-        color: #ede9f8 !important;
-        line-height: 1.1 !important;
-        letter-spacing: -0.8px !important;
-        margin: 0 0 20px !important;
-        display: block !important;
-        text-align: left !important;
-      }
-
-      .project-cover .date { display: none !important; }
-
-      .card-divider { display: none !important; }
-
-      .card-objective {
-        font-family: 'Helvetica Neue', Arial, sans-serif;
-        font-size: 14px;
-        line-height: 1.7;
-        color: rgba(237,233,248,0.62);
-        max-width: 600px;
-        margin-bottom: 10px;
-        display: block;
-      }
-
-      .card-result {
-        font-family: 'Helvetica Neue', Arial, sans-serif;
-        font-size: 13px;
-        line-height: 1.7;
-        color: rgba(237,233,248,0.35);
-        max-width: 600px;
-        display: block;
-      }
-
-      /* Mobile */
-      @media (max-width: 768px) {
-        .project-covers { padding: 0 4% !important; }
-        .project-cover {
-          flex-direction: column !important;
-          height: auto !important;
-        }
-        .cover-content-container { flex-direction: column !important; }
-        .cover-image-wrap {
-          flex: none !important;
-          width: 100% !important;
-          height: 240px !important;
-        }
-        .details-wrap {
-          border-left: none !important;
-          border-top: 1px solid #ebebeb !important;
-          padding: 32px 24px !important;
-        }
-        .project-cover .title { font-size: 28px !important; }
-      }
-    </style>
-    <script type="text/javascript" src="https://use.typekit.net/ik/dkSv4dMaOjHXuaRC7e8oh6ZCnWBVGU7KPjJW42O5K2qfeTjffHYEBsJzwD9oFDIDWD885QJtZeIUZ2M3Z2yR5QMX5Qy8wD9uw2sqFcIhZQjaFA9aZAJUjRw-6bI7OcuoSeNkieZzde8zOcFzdP37OcN3-e8kpcI0jhNlOfG0SY4zwKuh-AmaOcuoSeNkieZzde8zOcFzdPUlpWgzS1scdhUTdkoRdhXCdagG-W4EjPoRdhXCSY4zwKuh-AmaOcuoSeNkieZzde8zOcFzdPUaiaS0dagG-W4EjPoRdhXKgeZXdcCKgeilShGKgeU1dWj7fbKImsMMeMb6MPG4fJBmIMMjgkMgH6qJXR9bMs62JMI7fbR9FsMgeMq6MPGHfwPnMsMfeMw6MPGHfwKnMsMfeMb6MZMgywOdnMj.js?cb=7df94a2ddcbe22adc555051e82573f2f32728fa2" async onload="
-    try {
-      window.Typekit.load();
-    } catch (e) {
-      console.warn('Typekit not loaded.');
-    }
-    "></script>
+  <title>Ophir Zadicareo, product designer</title>
+  <meta name="description" content="Senior Product Designer in Tel Aviv, turning complicated processes into products people can use on their own." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:title" content="Ophir Zadicareo, product designer" />
+  <meta property="og:description" content="Senior Product Designer in Tel Aviv, turning complicated processes into products people can use on their own." />
+  <meta property="og:image" content="https://ophirza.com/images/ophir.jpg" />
+  <link rel="canonical" href="https://ophirza.com/" />
+  <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQMAAAAlPW0iAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAADUExURUxpcU3H2DoAAAABdFJOUwBA5thmAAAADElEQVQI12NgIA0AAAAwAAHHqoWOAAAAAElFTkSuQmCC"  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap" />
+  <link rel="stylesheet" href="dist/css/portfolio.css" />
+  <!-- Show or hide projects in projects.js -->
+  <script src="projects.js"></script>
 </head>
-  <body class="transition-enabled"><script>
+<body>
+<script>
 (function(){
   var KEY='portfolio_auth';
   if(sessionStorage.getItem(KEY)==='1')return;
@@ -336,393 +39,107 @@
   document.getElementById('pw-input').addEventListener('keydown',function(e){if(e.key==='Enter')tryAuth();});
   document.getElementById('pw-input').focus();
 })();
-</script>  <div class='page-background-video page-background-video-with-panel'>
-  </div>
-  <div class="js-responsive-nav">
-    <div class="responsive-nav">
-      <div class="close-responsive-click-area js-close-responsive-nav">
-        <div class="close-responsive-button"></div>
+</script>
+  <header class="top wrap">
+    <a class="name" href="index.html">Ophir Zadicareo</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Work</a>
+      <a href="about.html">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro wrap">
+      <h1>I turn complicated processes into products people can use on their own.</h1>
+      <div>
+        <p>I'm Ophir, a Senior Product Designer at Bluewhite in Tel Aviv. I work from first research to final UI.</p>
+        <div class="actions"><a class="button" href="#work">See my work</a><a class="link" href="#contact">Get in touch</a></div>
       </div>
-          <nav class="nav-container" data-hover-hint="nav" data-hover-hint-placement="bottom-start">
-                <div class="gallery-title"><a href="index.html" class="active">Portfolio</a></div>
-      <div class="page-title">
-        <a href="about.html" >About</a>
-      </div>
-      <div class="page-title">
-        <a href="contact.html" >Contact</a>
-      </div>
-          </nav>
-    </div>
-  </div>
-    <header class="site-header js-site-header " data-context="theme.nav" data-hover-hint="nav" data-hover-hint-placement="top-start">
-        <nav class="nav-container" data-hover-hint="nav" data-hover-hint-placement="bottom-start">
-                <div class="gallery-title"><a href="index.html" class="active">Portfolio</a></div>
-      <div class="page-title">
-        <a href="about.html" >About</a>
-      </div>
-      <div class="page-title">
-        <a href="contact.html" >Contact</a>
-      </div>
-        </nav>
-        <div class="hamburger-click-area js-hamburger">
-          <div class="hamburger">
-            <i></i>
-            <i></i>
-            <i></i>
+    </section>
+
+    <div id="work"></div>
+    <section class="lead" aria-label="Compass Mapper" data-project="mapping_app_case_study_v2">
+      <div class="wrap">
+        <img src="images/compass-mapper.jpg" width="1280" height="682" alt="Compass Mapper showing a finished almond block, with its boundary, row points and first row marked on a satellite map" />
+        <div class="lead-text">
+          <div>
+            <h2>Compass Mapper</h2>
+            <p class="meta">Bluewhite, 2024–2025. Lead product designer.</p>
+          </div>
+          <div>
+            <p>Farm customers could wait days or even months for a field rep to map a new block. I designed the app that lets them do it themselves, recording the field as they drive the tractor.</p>
+            <p>In the first field test, operators finished the whole flow without help and without a failed recording.</p>
+            <a class="link" href="mapping_app_case_study_v2.html">Read the Compass Mapper case study</a>
           </div>
         </div>
-    </header>
-    <div class="header-placeholder"></div>
-      <section class="site-hero">
-        <canvas class="hero-canvas" width="400" height="400" aria-hidden="true"></canvas>
-        <div class="hero-inner">
-          <h1 class="hero-title">Product designer</h1>
-          <p class="hero-sub">Hi, I'm Ophir — a product designer. I'm mostly here for the thinking part — the why, the how, staring at things until they make sense.</p>
-          <a class="hero-cta" href="#work">View my work <span class="hero-arrow">↓</span></a>
-          <p class="hero-meta">Senior Product Designer @ Bluewhite — based in Tel Aviv (for now)</p>
-        </div>
-        <div class="hero-deco" aria-hidden="true">OZ</div>
-      </section>
-      <script>
-        (function () {
-          var hero   = document.querySelector('.site-hero');
-          var canvas = document.querySelector('.hero-canvas');
-          var ctx    = canvas.getContext('2d');
-          var W = 120, H = 120;
-          canvas.width = W; canvas.height = H;
-
-          var BG = [35, 7, 77]; // #23074d
-
-          // Lava lamp blobs — physics-driven, vertical dominant
-          var blobs = [
-            { x:.28, y:.80, vx: .000008, vy:-.00012, r:.30 },
-            { x:.65, y:.20, vx:-.000006, vy: .00010, r:.26 },
-            { x:.50, y:.52, vx: .000010, vy:-.00008, r:.28 },
-          ];
-
-          var mx = -1, my = -1;
-          var PUSH_R = 0.28, PUSH_S = 0.002;
-          var SPEED = 0.38; // overall blob motion speed (lower = slower)
-
-          hero.addEventListener('mousemove', function (e) {
-            var r = hero.getBoundingClientRect();
-            mx = (e.clientX - r.left) / r.width;
-            my = (e.clientY - r.top)  / r.height;
-          });
-          hero.addEventListener('mouseleave', function () { mx = -1; });
-          hero.addEventListener('touchmove', function (e) {
-            var r = hero.getBoundingClientRect(), t = e.touches[0];
-            mx = (t.clientX - r.left) / r.width;
-            my = (t.clientY - r.top)  / r.height;
-            e.preventDefault();
-          }, { passive: false });
-          hero.addEventListener('touchend', function () { mx = -1; });
-
-          var imgData = ctx.createImageData(W, H);
-          var buf = imgData.data;
-
-          function smoothstep(a, b, x) {
-            var t = Math.max(0, Math.min(1, (x - a) / (b - a)));
-            return t * t * (3 - 2 * t);
-          }
-
-          function draw() {
-            // ── Physics ──────────────────────────────────────────────────
-            for (var i = 0; i < blobs.length; i++) {
-              var b = blobs[i];
-              b.x += b.vx * SPEED;
-              b.y += b.vy * SPEED;
-
-              // Vertical bounce with organic speed variation
-              if (b.y < 0.06) {
-                b.vy =  Math.abs(b.vy) * (0.88 + Math.random() * 0.24);
-                b.vx += (Math.random() - 0.5) * 0.0003;
-              }
-              if (b.y > 0.94) {
-                b.vy = -Math.abs(b.vy) * (0.88 + Math.random() * 0.24);
-                b.vx += (Math.random() - 0.5) * 0.0003;
-              }
-              // Soft horizontal walls
-              if (b.x < 0.12) b.vx += 0.00008;
-              if (b.x > 0.88) b.vx -= 0.00008;
-              b.vx *= 0.998;
-
-              // Blob-to-blob repulsion — causes splitting after merging
-              for (var j = 0; j < blobs.length; j++) {
-                if (i === j) continue;
-                var dx = b.x - blobs[j].x, dy = b.y - blobs[j].y;
-                var d  = Math.sqrt(dx * dx + dy * dy);
-                if (d < 0.32 && d > 0.001) {
-                  var f = (0.32 - d) / 0.32 * 0.00012;
-                  b.vx += (dx / d) * f;
-                  b.vy += (dy / d) * f;
-                }
-              }
-
-              // Mouse / touch push
-              if (mx >= 0) {
-                var mdx = b.x - mx, mdy = b.y - my;
-                var md  = Math.sqrt(mdx * mdx + mdy * mdy);
-                if (md < PUSH_R && md > 0.001) {
-                  var mf = ((PUSH_R - md) / PUSH_R); mf = mf * mf;
-                  b.vx += (mdx / md) * mf * PUSH_S;
-                  b.vy += (mdy / md) * mf * PUSH_S;
-                }
-              }
-            }
-
-            // World-space gradient: #23074d (top) → #cc5333 (bottom)
-            var C1 = [35, 7, 77], C2 = [204, 83, 51];
-
-            // ── Render (metaball iso-surface + world gradient) ────────────
-            for (var py = 0; py < H; py++) {
-              // gradient factor based on absolute vertical position
-              var gt = py / H;
-              var gr = C1[0] + (C2[0] - C1[0]) * gt;
-              var gg = C1[1] + (C2[1] - C1[1]) * gt;
-              var gb = C1[2] + (C2[2] - C1[2]) * gt;
-
-              for (var px = 0; px < W; px++) {
-                var field = 0;
-                for (var k = 0; k < blobs.length; k++) {
-                  var bl  = blobs[k];
-                  var bx  = bl.x * W, by = bl.y * H, br = bl.r * W;
-                  var ddx = px - bx, ddy = py - by;
-                  field  += (br * br) / (ddx * ddx + ddy * ddy + 0.5);
-                }
-                var idx   = (py * W + px) * 4;
-                var alpha = smoothstep(0.65, 1.05, field);
-                buf[idx]   = BG[0] + (gr - BG[0]) * alpha;
-                buf[idx+1] = BG[1] + (gg - BG[1]) * alpha;
-                buf[idx+2] = BG[2] + (gb - BG[2]) * alpha;
-                buf[idx+3] = 255;
-              }
-            }
-
-            ctx.putImageData(imgData, 0, 0);
-            requestAnimationFrame(draw);
-          }
-
-          draw();
-        })();
-      </script>
-  <div class="site-wrap cfix js-site-wrap">
-    <div class="site-container">
-      <div class="site-content e2e-site-content">
-        <main>
-          <section id="work" class="project-covers" data-context="page.gallery.covers">
-          <a class="project-cover js-project-cover-touch hold-space" href="mapping_app_case_study_v2.html">
-            <div class="cover-content-container">
-              <div class="cover-image-wrap">
-                <div class="cover-image">
-                    <div class="cover cover-normal">
-                      <img
-                        class="cover__img"
-                        src="mapping-pics/3.2%20Home%20page%3B%20Block%20list%3B%20All%20blocks.png"
-                        data-sizes="(max-width: 540px) 100vw, (max-width: 768px) 50vw, calc(100vw / 3)"
-                      >
-                    </div>
-                </div>
-              </div>
-              <div class="details-wrap">
-                <div class="details">
-                  <div class="details-inner">
-                    <div class="card-meta">Product Design · 2025</div>
-                    <div class="title">Compass Mapper</div>
-                    <div class="card-divider"></div>
-                    <span class="card-objective">Replace a field-rep-dependent farm block mapping process with a self-serve customer experience.</span>
-                    <span class="card-result">Customers now complete full mapping independently in under 1 day — no field presence required.</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </a>
-          <a class="project-cover js-project-cover-touch hold-space" href="amdocs-go-store.html" data-context="pages" data-identity="id:p656dba4ceeae5d31f0406f441bc333e86df0b28f6525e9d914fe8" data-hover-hint="galleryPageCover" data-hover-hint-id="p656dba4ceeae5d31f0406f441bc333e86df0b28f6525e9d914fe8">
-            <div class="cover-content-container">
-              <div class="cover-image-wrap">
-                <div class="cover-image">
-                    <div class="cover cover-normal">
-
-            <img
-              class="cover__img js-lazy"
-              src="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/b722ea21-52e0-4a52-9bc4-521bd0bca61e_rwc_430x0x581x773x32.png?h=00a428d4c5382418f2219beee825621f"
-              data-src="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/b722ea21-52e0-4a52-9bc4-521bd0bca61e_rwc_430x0x581x773x581.png?h=0449d1839671ec4a96f1b803e3486d1a"
-              data-srcset="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/b722ea21-52e0-4a52-9bc4-521bd0bca61e_rwc_430x0x581x773x640.png?h=e28e769abcf7ec03d2826b35ad994e3a 640w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/b722ea21-52e0-4a52-9bc4-521bd0bca61e_rwc_430x0x581x773x1280.png?h=0c5deaedef4c4a8037ce51f69ecd9e13 1280w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/b722ea21-52e0-4a52-9bc4-521bd0bca61e_rwc_430x0x581x773x1366.png?h=f1086a5b05be20f968691ef8eb1c8db0 1366w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/b722ea21-52e0-4a52-9bc4-521bd0bca61e_rwc_430x0x581x773x581.png?h=0449d1839671ec4a96f1b803e3486d1a 1920w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/b722ea21-52e0-4a52-9bc4-521bd0bca61e_rwc_430x0x581x773x581.png?h=0449d1839671ec4a96f1b803e3486d1a 2560w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/b722ea21-52e0-4a52-9bc4-521bd0bca61e_rwc_430x0x581x773x581.png?h=0449d1839671ec4a96f1b803e3486d1a 5120w"
-              data-sizes="(max-width: 540px) 100vw, (max-width: 768px) 50vw, calc(100vw / 3)"
-            >
-                              </div>
-                </div>
-              </div>
-              <div class="details-wrap">
-                <div class="details">
-                  <div class="details-inner">
-                    <div class="card-meta">Product Design · 2022</div>
-                    <div class="title">Amdocs Go Store</div>
-                    <div class="card-divider"></div>
-                    <span class="card-objective">Redesign a B2B self-service marketplace so telecom providers can discover, configure, and purchase services without friction.</span>
-                    <span class="card-result">A streamlined purchasing flow that reduced time-to-configure and brought enterprise commerce closer to consumer-grade simplicity.</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </a>
-          <a class="project-cover js-project-cover-touch hold-space" href="amdocs-outages.html" data-context="pages" data-identity="id:p65ae3beb30606ef719d0012a511c0e31e8aa119c279ee3eda90a2" data-hover-hint="galleryPageCover" data-hover-hint-id="p65ae3beb30606ef719d0012a511c0e31e8aa119c279ee3eda90a2">
-            <div class="cover-content-container">
-              <div class="cover-image-wrap">
-                <div class="cover-image">
-                    <div class="cover cover-normal">
-
-            <img
-              class="cover__img js-lazy"
-              src="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/c1b05d2c-d3d3-4b04-aaaf-2cdb6ec19e9a_rwc_400x0x638x851x32.png?h=cb4e2c2129b42df7867e9f085cad162b"
-              data-src="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/c1b05d2c-d3d3-4b04-aaaf-2cdb6ec19e9a_rwc_400x0x638x851x638.png?h=39fc994c5a00dc537cf42d63ff6e6c3b"
-              data-srcset="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/c1b05d2c-d3d3-4b04-aaaf-2cdb6ec19e9a_rwc_400x0x638x851x640.png?h=d784169043908918590fbc2286a88adf 640w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/c1b05d2c-d3d3-4b04-aaaf-2cdb6ec19e9a_rwc_400x0x638x851x1280.png?h=022996232b736a5195636aaed4130587 1280w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/c1b05d2c-d3d3-4b04-aaaf-2cdb6ec19e9a_rwc_400x0x638x851x1366.png?h=4d770f7708fdde982b11ed166aad3683 1366w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/c1b05d2c-d3d3-4b04-aaaf-2cdb6ec19e9a_rwc_400x0x638x851x638.png?h=39fc994c5a00dc537cf42d63ff6e6c3b 1920w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/c1b05d2c-d3d3-4b04-aaaf-2cdb6ec19e9a_rwc_400x0x638x851x638.png?h=39fc994c5a00dc537cf42d63ff6e6c3b 2560w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/c1b05d2c-d3d3-4b04-aaaf-2cdb6ec19e9a_rwc_400x0x638x851x638.png?h=39fc994c5a00dc537cf42d63ff6e6c3b 5120w"
-              data-sizes="(max-width: 540px) 100vw, (max-width: 768px) 50vw, calc(100vw / 3)"
-            >
-                              </div>
-                </div>
-              </div>
-              <div class="details-wrap">
-                <div class="details">
-                  <div class="details-inner">
-                    <div class="card-meta">Product Design · 2023</div>
-                    <div class="title">Amdocs Outages</div>
-                    <div class="card-divider"></div>
-                    <span class="card-objective">Give telecom operations teams real-time visibility into network incidents for faster detection, triage, and resolution.</span>
-                    <span class="card-result">A unified outage management platform that replaced fragmented tooling with a single, actionable source of truth.</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </a>
-          <a class="project-cover js-project-cover-touch hold-space" href="pocket.html" data-context="pages" data-identity="id:p65d0b85b2cc5dd3ce8119824e6bc8947fa17c077a63b1feb00659" data-hover-hint="galleryPageCover" data-hover-hint-id="p65d0b85b2cc5dd3ce8119824e6bc8947fa17c077a63b1feb00659">
-            <div class="cover-content-container">
-              <div class="cover-image-wrap">
-                <div class="cover-image">
-                    <div class="cover cover-normal">
-
-            <img
-              class="cover__img js-lazy"
-              src="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f9ebcc28-2be0-4a19-a1a2-4ce358ac72cf_rwc_799x314x342x455x32.png?h=94ae373a4dbdc86c02432c9751843144"
-              data-src="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f9ebcc28-2be0-4a19-a1a2-4ce358ac72cf_rwc_799x314x342x455x342.png?h=c6ea5ee82a0d38be240cd000b8f10d4c"
-              data-srcset="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f9ebcc28-2be0-4a19-a1a2-4ce358ac72cf_rwc_799x314x342x455x640.png?h=1b55630b8c7bdb40d9dd35e6d320a74c 640w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f9ebcc28-2be0-4a19-a1a2-4ce358ac72cf_rwc_799x314x342x455x1280.png?h=83f8a892ab6d875f2ea391ef0a23c2f7 1280w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f9ebcc28-2be0-4a19-a1a2-4ce358ac72cf_rwc_799x314x342x455x1366.png?h=09bc3836341002b7cfbb01b7023fe6ce 1366w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f9ebcc28-2be0-4a19-a1a2-4ce358ac72cf_rwc_799x314x342x455x1920.png?h=105873fcf78e90263648e26a1a382008 1920w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f9ebcc28-2be0-4a19-a1a2-4ce358ac72cf_rwc_799x314x342x455x342.png?h=c6ea5ee82a0d38be240cd000b8f10d4c 2560w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f9ebcc28-2be0-4a19-a1a2-4ce358ac72cf_rwc_799x314x342x455x342.png?h=c6ea5ee82a0d38be240cd000b8f10d4c 5120w"
-              data-sizes="(max-width: 540px) 100vw, (max-width: 768px) 50vw, calc(100vw / 3)"
-            >
-                              </div>
-                </div>
-              </div>
-              <div class="details-wrap">
-                <div class="details">
-                  <div class="details-inner">
-                    <div class="card-meta">UX Design · 2024</div>
-                    <div class="title">Pocket</div>
-                    <div class="card-divider"></div>
-                    <span class="card-objective">Reimagine the Pocket reading experience to surface the right content at the right moment and reduce friction in the save-to-read flow.</span>
-                    <span class="card-result">A redesigned discovery and reading interface that makes saving and consuming content feel effortless and intentional.</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </a>
-          <a class="project-cover js-project-cover-touch hold-space has-rollover" href="onetwofree.html" data-context="pages" data-identity="id:p5f7b417b7ded6cea9e683dd1db3d04d7cff357ad0d5d2ece22108" data-hover-hint="galleryPageCover" data-hover-hint-id="p5f7b417b7ded6cea9e683dd1db3d04d7cff357ad0d5d2ece22108">
-            <div class="cover-content-container">
-              <div class="cover-image-wrap">
-                <div class="cover-image">
-                    <div class="cover cover-rollover">
-
-            <img
-              class="cover__img js-lazy"
-              src="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f057105c-bb96-4d69-bcfd-254b48cc2099_carw_3x4x32.png?h=23bf6a9a7a3fdf8cd617298fa0a1e603"
-              data-src="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f057105c-bb96-4d69-bcfd-254b48cc2099_car_3x4.png?h=03ffa97e02ddb1a95397d122ea6efc31"
-              data-srcset="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f057105c-bb96-4d69-bcfd-254b48cc2099_carw_3x4x640.png?h=d9f7161182454cf0de3140336eef528f 640w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f057105c-bb96-4d69-bcfd-254b48cc2099_carw_3x4x1280.png?h=2ce49c6b18314cd719746cfe6ac4b405 1280w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f057105c-bb96-4d69-bcfd-254b48cc2099_carw_3x4x1366.png?h=14c4e4a51182fc619ba1cf341f5bd9d8 1366w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f057105c-bb96-4d69-bcfd-254b48cc2099_carw_3x4x1920.png?h=6fbff3c57513b4b0a864c173a3bec94d 1920w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f057105c-bb96-4d69-bcfd-254b48cc2099_carw_3x4x2560.png?h=402d1dc46634c76a45556048a80c13d4 2560w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/f057105c-bb96-4d69-bcfd-254b48cc2099_carw_3x4x5120.png?h=333ec4dedf48abbe7ed89f8cc5bdc68f 5120w"
-              data-sizes="(max-width: 540px) 100vw, (max-width: 768px) 50vw, calc(100vw / 3)"
-            >
-                              </div>
-                    <div class="cover cover-normal has-rollover">
-
-            <img
-              class="cover__img js-lazy"
-              src="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/e5c1f769-13ea-456c-ade5-75f071e3c13c_rwc_482x3739x589x784x32.png?h=442c6a7399b8a89a2f31004a7dd67a5c"
-              data-src="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/e5c1f769-13ea-456c-ade5-75f071e3c13c_rwc_482x3739x589x784x589.png?h=e2240df5970b96346870f712b9afe714"
-              data-srcset="https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/e5c1f769-13ea-456c-ade5-75f071e3c13c_rwc_482x3739x589x784x640.png?h=d6b2131de3c7e702de9536b2ff901d3f 640w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/e5c1f769-13ea-456c-ade5-75f071e3c13c_rwc_482x3739x589x784x1280.png?h=18be6f9066e96b807509d66d616d7c63 1280w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/e5c1f769-13ea-456c-ade5-75f071e3c13c_rwc_482x3739x589x784x1366.png?h=0fa075664503bf17ec9c899e9451a4cd 1366w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/e5c1f769-13ea-456c-ade5-75f071e3c13c_rwc_482x3739x589x784x589.png?h=e2240df5970b96346870f712b9afe714 1920w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/e5c1f769-13ea-456c-ade5-75f071e3c13c_rwc_482x3739x589x784x589.png?h=e2240df5970b96346870f712b9afe714 2560w, https://cdn.myportfolio.com/f336d56a-c4d7-4a34-bd6a-a9123d4662bd/e5c1f769-13ea-456c-ade5-75f071e3c13c_rwc_482x3739x589x784x589.png?h=e2240df5970b96346870f712b9afe714 5120w"
-              data-sizes="(max-width: 540px) 100vw, (max-width: 768px) 50vw, calc(100vw / 3)"
-            >
-                              </div>
-                </div>
-              </div>
-              <div class="details-wrap">
-                <div class="details">
-                  <div class="details-inner">
-                    <div class="card-meta">Product Design · 2020</div>
-                    <div class="title">OneTwoFree</div>
-                    <div class="card-divider"></div>
-                    <span class="card-objective">Help people safely visit parks and beaches during COVID by showing real-time crowd levels before they leave home.</span>
-                    <span class="card-result">A crowd-aware app keeping public spaces accessible and enjoyable without becoming dangerously overcrowded.</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </a>
-          </section>
-              <footer class="site-footer" data-hover-hint="footer">
-                  <div class="social pf-footer-social" data-context="theme.footer" data-hover-hint="footerSocialIcons">
-                    <ul>
-                            <li>
-                              <a href="https://www.linkedin.com/feed/?trk=nav_back_to_linkedin" target="_blank">
-                                <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 30 24" style="enable-background:new 0 0 30 24;" xml:space="preserve" class="icon">
-                                <path id="path-1_24_" d="M19.6,19v-5.8c0-1.4-0.5-2.4-1.7-2.4c-1,0-1.5,0.7-1.8,1.3C16,12.3,16,12.6,16,13v6h-3.4
-                                  c0,0,0.1-9.8,0-10.8H16v1.5c0,0,0,0,0,0h0v0C16.4,9,17.2,7.9,19,7.9c2.3,0,4,1.5,4,4.9V19H19.6z M8.9,6.7L8.9,6.7
-                                  C7.7,6.7,7,5.9,7,4.9C7,3.8,7.8,3,8.9,3s1.9,0.8,1.9,1.9C10.9,5.9,10.1,6.7,8.9,6.7z M10.6,19H7.2V8.2h3.4V19z"/>
-                                </svg>
-                              </a>
-                            </li>
-                            <li>
-                              <a href="https://www.instagram.com/ophir.za/" target="_blank">
-                                <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 30 24" style="enable-background:new 0 0 30 24;" xml:space="preserve" class="icon">
-                                <g>
-                                  <path d="M15,5.4c2.1,0,2.4,0,3.2,0c0.8,0,1.2,0.2,1.5,0.3c0.4,0.1,0.6,0.3,0.9,0.6c0.3,0.3,0.5,0.5,0.6,0.9
-                                    c0.1,0.3,0.2,0.7,0.3,1.5c0,0.8,0,1.1,0,3.2s0,2.4,0,3.2c0,0.8-0.2,1.2-0.3,1.5c-0.1,0.4-0.3,0.6-0.6,0.9c-0.3,0.3-0.5,0.5-0.9,0.6
-                                    c-0.3,0.1-0.7,0.2-1.5,0.3c-0.8,0-1.1,0-3.2,0s-2.4,0-3.2,0c-0.8,0-1.2-0.2-1.5-0.3c-0.4-0.1-0.6-0.3-0.9-0.6
-                                    c-0.3-0.3-0.5-0.5-0.6-0.9c-0.1-0.3-0.2-0.7-0.3-1.5c0-0.8,0-1.1,0-3.2s0-2.4,0-3.2c0-0.8,0.2-1.2,0.3-1.5c0.1-0.4,0.3-0.6,0.6-0.9
-                                    c0.3-0.3,0.5-0.5,0.9-0.6c0.3-0.1,0.7-0.2,1.5-0.3C12.6,5.4,12.9,5.4,15,5.4 M15,4c-2.2,0-2.4,0-3.3,0c-0.9,0-1.4,0.2-1.9,0.4
-                                    c-0.5,0.2-1,0.5-1.4,0.9C7.9,5.8,7.6,6.2,7.4,6.8C7.2,7.3,7.1,7.9,7,8.7C7,9.6,7,9.8,7,12s0,2.4,0,3.3c0,0.9,0.2,1.4,0.4,1.9
-                                    c0.2,0.5,0.5,1,0.9,1.4c0.4,0.4,0.9,0.7,1.4,0.9c0.5,0.2,1.1,0.3,1.9,0.4c0.9,0,1.1,0,3.3,0s2.4,0,3.3,0c0.9,0,1.4-0.2,1.9-0.4
-                                    c0.5-0.2,1-0.5,1.4-0.9c0.4-0.4,0.7-0.9,0.9-1.4c0.2-0.5,0.3-1.1,0.4-1.9c0-0.9,0-1.1,0-3.3s0-2.4,0-3.3c0-0.9-0.2-1.4-0.4-1.9
-                                    c-0.2-0.5-0.5-1-0.9-1.4c-0.4-0.4-0.9-0.7-1.4-0.9c-0.5-0.2-1.1-0.3-1.9-0.4C17.4,4,17.2,4,15,4L15,4L15,4z"/>
-                                  <path d="M15,7.9c-2.3,0-4.1,1.8-4.1,4.1s1.8,4.1,4.1,4.1s4.1-1.8,4.1-4.1S17.3,7.9,15,7.9L15,7.9z M15,14.7c-1.5,0-2.7-1.2-2.7-2.7
-                                    c0-1.5,1.2-2.7,2.7-2.7s2.7,1.2,2.7,2.7C17.7,13.5,16.5,14.7,15,14.7L15,14.7z"/>
-                                  <path d="M20.2,7.7c0,0.5-0.4,1-1,1s-1-0.4-1-1s0.4-1,1-1S20.2,7.2,20.2,7.7L20.2,7.7z"/>
-                                </g>
-                                </svg>
-                              </a>
-                            </li>
-                            <li>
-                              <a href="mailto:ophirzad@gmail.com">
-                                <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 30 24" style="enable-background:new 0 0 30 24;" xml:space="preserve" class="icon">
-                                  <g>
-                                    <path d="M15,13L7.1,7.1c0-0.5,0.4-1,1-1h13.8c0.5,0,1,0.4,1,1L15,13z M15,14.8l7.9-5.9v8.1c0,0.5-0.4,1-1,1H8.1c-0.5,0-1-0.4-1-1 V8.8L15,14.8z"/>
-                                  </g>
-                                </svg>
-                              </a>
-                            </li>
-                    </ul>
-                  </div>
-                <div class="footer-text">
-                  
-                </div>
-              </footer>
-        </main>
       </div>
+    </section>
+
+    <section class="more-work wrap">
+      <h2>More work</h2>
+
+      <article class="project" data-project="amdocs-outages">
+        <div class="panel panel-name" style="background: #f6cfe0" aria-hidden="true">Outages</div>
+        <div class="project-text">
+          <h3>Amdocs Outages</h3>
+          <p class="meta">Amdocs, 2023. Product design.</p>
+          <a class="link" href="amdocs-outages.html">Read the Outages case study</a>
+        </div>
+      </article>
+
+      <article class="project" data-project="amdocs-go-store">
+        <div class="panel panel-name" style="background: #2631b0; color: #fff" aria-hidden="true">Go Store</div>
+        <div class="project-text">
+          <h3>Amdocs Go Store</h3>
+          <p class="meta">Amdocs, 2022. Product design.</p>
+          <a class="link" href="amdocs-go-store.html">Read the Go Store case study</a>
+        </div>
+      </article>
+
+      <article class="project" data-project="pocket">
+        <div class="panel" style="background: #cdeccf">
+          <img class="phone" src="images/pocket-plan.jpg" alt="A savings plan with ways to reach the goal" />
+          <img class="phone" src="images/pocket-earn.jpg" alt="Ideas for earning money, with dog walking opened" />
+        </div>
+        <div class="project-text">
+          <h3>Pocket</h3>
+          <p class="meta">Team concept, 2024. UX design.</p>
+          <p>A money app for teens aged 12 to 16. It starts from something they want, such as a concert ticket, and helps them plan how to save and earn for it while parents keep oversight.</p>
+          <a class="link" href="pocket.html">Read the Pocket case study</a>
+        </div>
+      </article>
+
+      <article class="project" data-project="onetwofree">
+        <div class="panel panel-flush" style="background: #81d1f5">
+          <img class="full" src="images/onetwofree.jpg" alt="OneTwoFree screens in Hebrew, with nearby parks and beaches, a calendar and a map of the beach" />
+        </div>
+        <div class="project-text">
+          <h3>OneTwoFree</h3>
+          <p class="meta">2020. Product design and branding.</p>
+          <p>During COVID, people could not tell how crowded a park or beach was until they got there. This app shows crowd levels in advance, so they can choose a quieter place or time.</p>
+          <a class="link" href="onetwofree.html">Read the OneTwoFree case study</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="about-teaser">
+      <div class="wrap">
+        <img class="portrait" src="images/ophir.jpg" alt="Ophir smiling with arms crossed, in front of a mural of leaves and flowers" />
+        <div>
+          <h2>I'm mostly here for the thinking part</h2>
+          <p>The why, the how, and staring at things until they make sense. I trained in visual communication, then moved into product design at Amdocs and Bluewhite.</p>
+          <a class="link" href="about.html">More about me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" class="contact">
+    <div class="wrap">
+      <h2>Have a complicated product to work through?</h2>
+      <p>Tell me what you are building, who uses it and where they get stuck. Teams and freelance clients can both reach me here.</p>
+      <a class="button" href="mailto:ophirzad@gmail.com">ophirzad@gmail.com</a>
+      <div class="small"><span>Ophir Zadicareo, product designer in Tel Aviv</span><a href="https://www.instagram.com/ophir.za/">Instagram</a></div>
     </div>
-  </div>
+  </footer>
 </body>
-<script type="text/javascript">
-  // fix for Safari's back/forward cache
-  window.onpageshow = function(e) {
-    if (e.persisted) { window.location.reload(); }
-  };
-</script>
-  <script type="text/javascript">var __config__ = {"page_id":"p6569fc37266333c50c93e391bd4f1626b40b2a8616143bd0f47c1","theme":{"name":"marta\/tom"},"pageTransition":true,"linkTransition":true,"disableDownload":false,"localizedValidationMessages":{"required":"This field is required","Email":"This field must be a valid email address"},"lightbox":{"enabled":true,"color":{"opacity":0.94,"hex":"#FFFFFF"}},"cookie_banner":{"enabled":false}};</script>
-  <script type="text/javascript" src="site/translations"></script>
-  <script type="text/javascript" src="dist/js/main.js"></script>
 </html>
