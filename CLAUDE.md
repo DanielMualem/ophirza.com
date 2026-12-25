@@ -22,11 +22,16 @@ npx serve .
 Each page is a standalone `.html` file at the root:
 - `index.html` — homepage and portfolio gallery (the root page served by default)
 - `about.html`, `contact.html` — standard pages
+- `index.html` and `about.html` use `dist/css/portfolio.css` only; the other pages still use the older `main.css`/`main.js`
 - `pocket.html`, `amdocs-go-store.html`, `amdocs-outages.html`, `onetwofree.html`, `mapping_app_case_study_v2.html` — project detail pages
 
 Navigation between pages uses plain `<a href="page.html">` links.
 
+### Showing and hiding projects
+`projects.js` holds one true/false switch per project. It hides the project on the homepage and in "You may also like" on the case studies. Never delete a hidden project; its page still opens by direct link.
+
 ### Assets
+- `images/` — images for the homepage and About page
 - `dist/css/main.css` — all styles
 - `dist/js/main.js` — all JS (includes jQuery 2.2.4, lightbox, nav, form logic)
 - `videos/` — MP4 files tracked with **Git LFS** (`.gitattributes` configures this)
